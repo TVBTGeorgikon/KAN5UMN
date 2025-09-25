@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head><title>5-ös pont</title>
+<style type="text/css">
+p {
+font-family: Arial
+}
+  a.button {
+    align="center";
+    padding: 1px 6px;
+    border: 1px outset buttonborder;
+    border-radius: 3px;
+    color: buttontext;
+    background-color: buttonface;
+    text-decoration: none;
+}
+</style>
+</head>
+<body bgcolor="#FFFFFF">
+<br>
+<br>
+<br>
+<div class="cim"><p align="center" style="font-size:16px"><b>Kedves Érdeklődő!</b><br>
+Ez a QR kód a MATE Vadgazdálkodási 🐗 <br>és Természetvédelmi 🌷 Intézet játékának része. <br><br>Ha részt szeretnél venni a játékban, keress meg minket, és egy rövid regisztráció után kezdődhet is a vadászat az elrejtett QR kódokra. A helyes kitöltők jelképes ajándékkal gazdagodhatnak. 🤩
+Ha már regisztráltál, nincs más teendőd, mint beírni a tőlünk kapott azonosítód, válaszolni a kérdésre és folytatni a keresést.<br><br>
+Jó szórakozást! 😊</p></div>
+<p align="center" style="font-size:200px"><b>5</b></p>
+    <br>
+<a align="center" href="https://google.com" class="button">Tovább a kérdéshez</a>
+  
+</body>
+</html>
